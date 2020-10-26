@@ -1,7 +1,8 @@
-Demonstrating Issues on OCR Issue Site
+# Demonstrating Issues on OCR Issue Site
 
 Run WAVE. Review 9 color contrast issues (only issues flagged). 
-1. Discuss keyboard navigation, and the need for a visible focus indicator. (page does not display a visible focus indicator). Hover over items with a mouse to get the point across. 
+1. Discuss keyboard navigation, and the need for a visible focus indicator. (page does not display a visible focus indicator). 
+- Hover over items with a mouse to get the point across. 
 1. Switch to accessible page to demonstrate visible focus indicator.
 1. Switch back to the issues page and use the “Force Focus Bookmarklet”.
 1. Now that focus is forced, TAB through the page. Discuss lack of skip navigation link. 
